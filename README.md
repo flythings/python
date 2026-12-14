@@ -82,7 +82,7 @@ A `FlyThings` client holds one connection (server and credentials) and hands out
 The real-time and actions APIs keep sockets and threads open; `client.close()` (or a `with` block) stops them.
 
 - [Migrating to 3.0](docs/Migration.md)
-- [3.0 verification status](docs/Verification.md): what has been checked against a live server before release
+- [3.0 verification status](docs/Verification.md): what has been checked against a live server, and what is still pending
 - [Change log](CHANGELOG.md)
 
 ## Development

@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md) · [Migrating to 3.0](Migration.md)
 
-3.0 rewrites the whole client, so every API needs a check against a live FlyThings server before release. This page tracks that work. When you check an item, tick it and add the date and the server you used (for example `beta`). If something fails, open an issue and link it next to the item. Remove this page once 3.0 is released.
+3.0 rewrites the whole client, so every API needs a check against a live FlyThings server. 3.0.0 was released before all of them were done: the unticked items below have not been checked against a live server yet. This page tracks that work. When you check an item, tick it and add the date and the server you used (for example `beta`). If something fails, open an issue and link it next to the item. Remove this page once every item is ticked.
 
 ## What has been checked so far
 

@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.0.0a0 (2026-10-09)
+## 3.0.0 (2026-12-14)
 
 3.0 replaces the 2.x API. See [Migrating to 3.0](docs/Migration.md) for the replacement of each 2.x function.
 
